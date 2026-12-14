@@ -1,0 +1,12 @@
+# Build output
+/ndig
+*.dSYM/
+*.o
+build/
+
+# macOS
+.DS_Store
+
+# Editor: keep the shared C/C++ IntelliSense config, ignore everything else
+.vscode/*
+!.vscode/c_cpp_properties.json
