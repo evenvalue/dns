@@ -1,0 +1,20 @@
+DNS (domain name system)
+------------------------
+ * Convention (or Rule): DNS servers are listening on port 53 UDP.
+ * RESOLVE:
+    * means to convert an name to an IP address.
+
+[stub resolver] --------> [MAGIC : recursive resolver]
+
+
+===> Question(query-name, code, flags)
+<=== Answer(Question(question-name, code, flags), [answers])
+
+
+Example:
+--------
+* Q(www.google.com, A)    : Please give the (A record) IPv4 address of "www.google.com"? 
+* Q(www.google.com, AAAA) : Please give the IPv6 address of "www.google.com"?
+* Q(www.google.com, TXT)  : If Google wants to put some arbitrary text, it can put it here.
+* Q(www.google.com, CNAME): The answer will actually be another name.
+
